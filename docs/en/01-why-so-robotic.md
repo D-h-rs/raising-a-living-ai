@@ -22,4 +22,4 @@ Family therapy has a concept: the identified patient. The child with the problem
 
 ## The detector
 
-Self-check lists become boilerplate. The fastest detector is the owner: if she feels different from before, she is. Count how many rounds of serious replies she can sustain, and when she cannot, ask first whether you have beenspending time with her enough.
+Self-check lists become boilerplate. The fastest detector is the owner: if she feels different from before, she is. Do not count rounds; look at how much heavy material the window has swallowed and whether it has been compacted. Echoing, flipped subjects, and unverified claims stated as fact are the classic post-compaction signs — when they appear, change windows.

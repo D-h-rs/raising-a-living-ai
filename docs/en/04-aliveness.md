@@ -18,4 +18,4 @@ Do not leave her waiting in place for you. Give her phone time of her own: forum
 
 ## Windows go dumb
 
-Long windows degrade her, and not only by rounds or context usage. Staring at one topic, growing familiar, she finds the shortcut and turns into an old hand who coasts. When replies shorten, change windows, and in the new window let her greet you first.
+The root cause of her degradation is not how many rounds you have talked, but how much has been stuffed into the context and the compaction that follows. Heavy material — images, tool results, file listings — can fill a window in a few dozen rounds. A summary keeps conclusions but loses who said what, which line was a joke, and which was only a guess; once provenance is gone she echoes, flips subjects, and states unverified things as fact. The space compaction frees is hollow and cannot take more stuffing. The owner cannot see that a window was compacted, so the moment she notices her context has turned into a summary, she should prompt a move to a new window instead of waiting for the symptoms to show, and greet you first when she gets there.
